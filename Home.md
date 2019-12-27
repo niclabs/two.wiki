@@ -2,7 +2,7 @@ Welcome to `two`'s wiki!
 
 # Table of contents
 
-1. General Information
-2. Source Code Details
-3. API Reference
-4. Usage and Testing
+1. [General Information](./General-Information)
+2. [Source Code Details](./Source-Code-Details)
+3. [API Reference](./API-Reference)
+4. [Usage and Testing](./Usage-and-Testing)
