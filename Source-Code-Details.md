@@ -14,7 +14,7 @@ The library's flow-control implementation has been designed as follows:
 
 * If the flow-control window size is insufficient (when sending a `DATA` frame), the server attempts to resume sending the DATA whenever it receives either a `SETTINGS` or `WINDOW_UPDATE` frame.
 
-* Since the server currently only accepts `GET` method requests (`POST` isn'st implemented), it won't send any `WINDOW_UPDATE` frames.
+* Since the server currently only accepts `GET` method requests (`POST` isn't implemented), it won't send any `WINDOW_UPDATE` frames.
 
 ## Testing with `h2spec`
 
